@@ -110,3 +110,7 @@ V. Realinho, M. Vieira Martins, J. Machado and L. Baptista (2021). Licensed unde
 ## Tech stack
 
 Python · scikit-learn · XGBoost · LightGBM · imbalanced-learn (SMOTE) · SHAP · SciPy · pandas · NumPy · Matplotlib · Seaborn
+
+## License
+
+Code released under the [MIT License](LICENSE). The dataset keeps its original CC BY 4.0 licence.
